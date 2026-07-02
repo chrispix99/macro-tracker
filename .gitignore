@@ -1,0 +1,10 @@
+node_modules/
+.bun-cache/
+.space-build*
+dist/
+*.db
+*.db-*
+audits/
+assets/
+.DS_Store
+.env

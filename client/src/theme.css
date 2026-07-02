@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  /* Clingy Bear – warm cream kitchen notebook */
+  --bg: #faf6ef;
+  --surface: #f2e9d8;
+  --surface-2: #ffffff;
+  --text: #2b241d;
+  --dim: #7a6e60;
+  --border: #e3d6c1;
+  --accent: #d97706; /* protein / terracotta amber */
+  --accent-2: #6b8f5a; /* sage – carbs / hit */
+  --accent-3: #7a4a2a; /* cocoa – fat */
+  --accent-4: #4a7a8c; /* sky – calories */
+  --success: #3a7d44;
+  --danger: #c24a2b;
+  --ring-bg: #e8dcc8;
+  --radius: 20px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-ui: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b1917;
+    --surface: #262320;
+    --surface-2: #2f2b27;
+    --text: #f0e8da;
+    --dim: #a89884;
+    --border: #3a342c;
+    --accent: #f19a2f;
+    --accent-2: #8ab56a;
+    --accent-3: #c47a4a;
+    --accent-4: #6aa8bd;
+    --success: #5ca867;
+    --danger: #e06b4a;
+    --ring-bg: #2f2b27;
+  }
+}
+
+html, body {
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.font-display { font-family: var(--font-display); }

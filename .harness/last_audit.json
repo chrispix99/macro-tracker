@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "audited_at_ms": 1782950407602,
+  "audit_dir": "/home/hatch/workspace/ts-spaces/macro-tracker/audits/2026-07-01T23-59-49Z-833584262",
+  "tests_authored": 3,
+  "tests_passed": 3,
+  "tests_failed": 0
+}

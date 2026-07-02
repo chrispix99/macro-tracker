@@ -1,0 +1,34 @@
+{
+  "backend": {
+    "actions": [],
+    "data_strategy": {
+      "kind": "client_only",
+      "rationale": "Macro logging is personal, offline-first, AuDHD daily-use tool. All state (targets, meals, foods, presets, weight entries) lives in localStorage. Food database is bundled client-side (~250 common foods + Rena/Chis staples like protein coffee), with optional OpenFoodFacts barcode lookup when online. No server sync needed, no cron, no external API dependency for core logging. Fully works on a plane / at SeaTac with bad wifi."
+    },
+    "freshness": "static",
+    "schema_summary": ""
+  },
+  "design_brief": {
+    "aesthetic": "Clingy Bear scoreboard — warm, protein-first, encouraging, no diet-shaming. Earthy kitchen-notebook meets gym whiteboard — soft cream paper, hand-drawn ring charts, chunky tap targets, micro-win confetti. Direct and kind, like Rena.",
+    "banned_compositions": [
+      {
+        "generic_pattern": "Calorie-policing dashboard with red warning bars and a spreadsheet food log",
+        "structural_alternative": "Four big macro rings ARE the home screen — protein front-and-center, remaining grams to hit shown as the headline number"
+      },
+      {
+        "generic_pattern": "Tiny search-results list with nutrition facts crammed in rows",
+        "structural_alternative": "Food picker is large-card grid with 1-tap add, recent/favorites row at top, portion stepper built into the add sheet"
+      },
+      {
+        "generic_pattern": "Left-nav / tab bar with separate pages for log, stats, settings",
+        "structural_alternative": "Single-scroll day view: rings → quick-add → today's meals → weekly strip, settings in a top-right sheet"
+      }
+    ],
+    "colors": "Base: warm cream #faf6ef, ink #2b241d. Surface: bone #f2e9d8. Primary accent: terracotta/amber #d97706 (protein ring). Secondary accents: sage #6b8f5a (goal hit / carbs), cocoa #7a4a2a (fat), sky #4a7a8c (calories). Success green #3a7d44. Text dim #7a6e60. Dark mode inverts to charcoal #1b1917 / #262320 with warm amber rings.",
+    "hero_element": "Live macro rings — four concentric / quadrant rings (Protein / Carbs / Fat / Calories) dominating the top of the screen, with 'Xg protein left to hit' as the center headline. Updates instantly as meals are logged, turns sage green when a macro hits target. This is the dopamine scoreboard Chris opens 10×/day.",
+    "moment": "Chris, AuDHD Meta engineer mid-commute at SeaTac (or on a plane with no wifi), just finished his protein coffee, needs to log lunch in 15 seconds, see exactly how much protein he still needs to hit, and get a micro-win ping when the ring closes.",
+    "typography": "Fraunces (Google Fonts) for headings / ring numbers — warm, friendly, slightly quirky, great at large display sizes. DM Sans for body / UI labels — clean, highly legible, big tap targets. Both loaded via Google Fonts."
+  },
+  "verification_strategy": "Build client-only Space, run web_artifact_build, seed localStorage via the UI test (add a meal, confirm macro rings update), run web_artifact_audit with UI tests exercising: (1) log a food from the bundled DB and verify protein ring increments, (2) create a custom food / meal preset and re-add it. Inspect both mobile and desktop screenshots for ring rendering, big tap targets, and Clingy Bear warm styling. Confirm CSV export button exists.",
+  "visual_content_strategy": "Utility-first macro scoreboard; no decorative photography — the four macro rings, food cards, and meal timeline ARE the content. Iconography via lucide-react (Utensils, Target, etc.). Generated space icon (food scale + dumbbell) is the only illustrative image. No remote content imagery, no hotlink risk."
+}
